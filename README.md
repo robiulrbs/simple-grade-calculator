@@ -22,8 +22,9 @@ Make sure Python is installed.
 
 ```bash
 python grade_calculator.py
+```
 
-Example
+### Example
 ===== Student Grade Calculator =====
 
 Enter student name: Robiul
@@ -37,5 +38,5 @@ Total Marks: 253.00
 Average: 84.33
 Grade: A+
 
-Technology
+### Technology
 Python 3
